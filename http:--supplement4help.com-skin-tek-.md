@@ -1,0 +1,5 @@
+Regarding the maximum factor, we must consider that creams with factor above 50 do not have hardly any differences among themselves. "Today there is a European directive that says sunscreens if they have a higher rate of 50 should not promote it . They should put 50+ because the difference <a href="http://supplement4help.com/skin-tek/">Skin Tek</a> between 70 and 100 is minimal. It is more advertising than anything else , " he adds specialist.
+
+"A protector 30 blocks 96.7% of ultraviolet B rays and one 50 blocks 98% , " says Alejandro Martin-Weevil specialist Ruber Clinic Juan Bravo in Madrid, and academician of the Spanish Agency of Dermatology and Veneralogía (AEDV) . You can see more clearly in this graph . Thus, people of phototype III -people chestnuts with intermediate skin color, as most Spaniards should use an SPF 30 while phototype II clear and delicadas- -skins or phototype I -very clear and pelirrojas- should use a factor 40 or 50, according to the AEDV .
+
+http://supplement4help.com/skin-tek/
